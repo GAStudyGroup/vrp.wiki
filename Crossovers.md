@@ -1,7 +1,5 @@
-## Crossovers
+#### OX (Ordered Crossover)
 
-### OX (Ordered Crossover)
+#### GPX (Generalized Partition Crossover)
 
-### GPX (Generalized Partition Crossover)
-
-### RBX (Route Based Crossover) _Coming soon!_
+#### RBX (Route Based Crossover) _Coming soon!_
