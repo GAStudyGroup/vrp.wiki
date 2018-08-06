@@ -1,9 +1,7 @@
-## Initial Population Methods
+#### Random Method
 
-### Random Method
+#### Capacited K-Means Method
 
-### Capacited K-Means Method
+#### Mutation By Prins et al. Method
 
-### Mutation By Prins et al. Method
-
-### Combined Method
+#### Combined Method
