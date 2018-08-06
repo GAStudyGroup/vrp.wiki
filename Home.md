@@ -1,33 +1,12 @@
-# Available Algorithms
+# Vehicle Routing Problem
 
-## Crossovers
+Welcome to our project, in this Wiki you be able to know a little bit more about each of the methods available in this application.
 
-### OX (Ordered Crossover)
 
-### GPX (Generalized Partition Crossover)
 
-### RBX (Route Based Crossover) _Coming soon!_
 
-## Heuristics 
 
-### Repair
 
-### Trim
 
-## Mutation
 
-### 2 - OPT
 
-### Mutation by Prins et al.
-
-## Initial Population
-
-### Random Method
-
-### Capacited K-Means Method
-
-### Mutation By Prins et al. Method
-
-### Combined Method
-
-## Fitness
