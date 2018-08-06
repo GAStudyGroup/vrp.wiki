@@ -1,5 +1,3 @@
-## Heuristics 
+#### Repair
 
-### Repair
-
-### Trim
+#### Trim
