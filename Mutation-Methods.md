@@ -1,5 +1,3 @@
-## Mutation
+#### 2 - OPT
 
-### 2 - OPT
-
-### Mutation by Prins et al.
+#### Mutation by Prins et al.
