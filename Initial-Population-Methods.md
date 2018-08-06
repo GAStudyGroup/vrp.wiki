@@ -1,4 +1,4 @@
-## Initial Population
+## Initial Population Methods
 
 ### Random Method
 
